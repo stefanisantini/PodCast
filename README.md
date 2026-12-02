@@ -1,10 +1,10 @@
-#  Podcast — Pílulas de Conhecimento em Computação
+#  Podcast - Pílulas de Conhecimento em Computação
 
 > *"Discussão sobre o mundo profissional da tecnologia com a colaboração do Curso de Licenciatura em Ciência da Computação da Universidade Federal do Tocantins (UFT) e o apoio da Pro Reitoria de Extensão e Cultura (PROEX)."*
 
 **Ano de realização:** 2023  
- **Modalidade:** Projeto de Pesquisa (com apoio da PROEX — UFT)  
- **Curso:** Licenciatura em Computação — Universidade Federal do Tocantins (UFT)
+ **Modalidade:** Projeto de Pesquisa (com apoio da PROEX - UFT)  
+ **Curso:** Licenciatura em Computação - Universidade Federal do Tocantins (UFT)
 
 ---
 
@@ -16,7 +16,7 @@ A proposta da série foi aproximar a comunidade acadêmica e o público interess
 
 ---
 
-###  Episódios — Série Profissões
+###  Episódios - Série Profissões
 
 #### 1️⃣ Série Profissões: Analista de Dados
 * **Descrição:** O Professor Doutor Eduardo Ribeiro, em colaboração com a aluna Stéfani Santini, do curso de Licenciatura em Computação da Universidade Federal do Tocantins (UFT), conduziram uma entrevista com o Analista de Dados **Victor Bertoldo**, com o propósito de esclarecer acerca de sua trajetória na área.
@@ -53,11 +53,11 @@ A proposta da série foi aproximar a comunidade acadêmica e o público interess
 
 ###  Créditos e Agradecimentos
 
-* **Condução e Pesquisa (Aluna):** Stéfani Santini *(Licenciatura em Computação — UFT)*
-* **Condução e Orientação:** Prof. Dr. Eduardo Ribeiro *(Licenciatura em Computação — UFT)*
+* **Condução e Pesquisa (Aluna):** Stéfani Santini *(Licenciatura em Computação - UFT)*
+* **Condução e Orientação:** Prof. Dr. Eduardo Ribeiro *(Licenciatura em Computação - UFT)*
 * **Convidados Entrevistados:**
-  * Victor Bertoldo — Analista de Dados
-  * Tatiana Jandira — Administradora de Banco de Dados
-  * Yago de Souza Oliveira — Desenvolvedor de Software Mobile
-  * Prof. Tiago Almeida — Professor de Computação
+  * Victor Bertoldo - Analista de Dados
+  * Tatiana Jandira - Administradora de Banco de Dados
+  * Yago de Souza Oliveira - Desenvolvedor de Software Mobile
+  * Prof. Tiago Almeida - Professor de Computação
 * **Apoio Institucional:** Curso de Licenciatura em Computação (UFT) e Pró-Reitoria de Extensão e Cultura (PROEX).
