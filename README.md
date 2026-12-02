@@ -1,14 +1,14 @@
-# 🎙️ Podcast — Pílulas de Conhecimento em Computação
+#  Podcast — Pílulas de Conhecimento em Computação
 
 > *"Discussão sobre o mundo profissional da tecnologia com a colaboração do Curso de Licenciatura em Ciência da Computação da Universidade Federal do Tocantins (UFT) e o apoio da Pro Reitoria de Extensão e Cultura (PROEX)."*
 
-📅 **Ano de realização:** 2023  
-🔬 **Modalidade:** Projeto de Pesquisa (com apoio da PROEX — UFT)  
-🎓 **Curso:** Licenciatura em Computação — Universidade Federal do Tocantins (UFT)
+**Ano de realização:** 2023  
+ **Modalidade:** Projeto de Pesquisa (com apoio da PROEX — UFT)  
+ **Curso:** Licenciatura em Computação — Universidade Federal do Tocantins (UFT)
 
 ---
 
-### 💡 Sobre o Projeto
+###  Sobre o Projeto
 
 Este repositório reúne o registro e a documentação da **Série Profissões**, desenvolvida no âmbito de um **projeto de pesquisa em 2023**, com a colaboração do curso de **Licenciatura em Computação da Universidade Federal do Tocantins (UFT)** e o apoio da **Pró-Reitoria de Extensão e Cultura (PROEX)**.
 
@@ -16,7 +16,7 @@ A proposta da série foi aproximar a comunidade acadêmica e o público interess
 
 ---
 
-### 🎧 Episódios — Série Profissões
+###  Episódios — Série Profissões
 
 #### 1️⃣ Série Profissões: Analista de Dados
 * **Descrição:** O Professor Doutor Eduardo Ribeiro, em colaboração com a aluna Stéfani Santini, do curso de Licenciatura em Computação da Universidade Federal do Tocantins (UFT), conduziram uma entrevista com o Analista de Dados **Victor Bertoldo**, com o propósito de esclarecer acerca de sua trajetória na área.
@@ -36,7 +36,7 @@ A proposta da série foi aproximar a comunidade acadêmica e o público interess
 
 ---
 
-### 🛠️ Ferramentas Utilizadas
+###  Ferramentas Utilizadas
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva" title="Canva" width="42" height="42"/>
@@ -51,7 +51,7 @@ A proposta da série foi aproximar a comunidade acadêmica e o público interess
 
 ---
 
-### 🤝 Créditos e Agradecimentos
+###  Créditos e Agradecimentos
 
 * **Condução e Pesquisa (Aluna):** Stéfani Santini *(Licenciatura em Computação — UFT)*
 * **Condução e Orientação:** Prof. Dr. Eduardo Ribeiro *(Licenciatura em Computação — UFT)*
